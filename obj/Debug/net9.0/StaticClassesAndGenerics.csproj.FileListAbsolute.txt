@@ -1,0 +1,14 @@
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\bin\Debug\net9.0\StaticClassesAndGenerics.exe
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\bin\Debug\net9.0\StaticClassesAndGenerics.deps.json
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\bin\Debug\net9.0\StaticClassesAndGenerics.runtimeconfig.json
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\bin\Debug\net9.0\StaticClassesAndGenerics.dll
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\bin\Debug\net9.0\StaticClassesAndGenerics.pdb
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.AssemblyInfoInputs.cache
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.AssemblyInfo.cs
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.csproj.CoreCompileInputs.cache
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.dll
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\refint\StaticClassesAndGenerics.dll
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.pdb
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\StaticClassesAndGenerics.genruntimeconfig.cache
+C:\Users\Shahnavoz\Desktop\C#-September\StaticClassesAndGenerics\obj\Debug\net9.0\ref\StaticClassesAndGenerics.dll
